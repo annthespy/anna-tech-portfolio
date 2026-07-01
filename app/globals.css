@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background: #050506;
+    color: #ffffff;
+    font-family: "Outfit", ui-sans-serif, system-ui, -apple-system,
+      BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: #ff3b6b;
+    color: #ffffff;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: #6e6e77;
+  }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes draw {
+  to { stroke-dashoffset: 0; }
+}
+
+@layer utilities {
+  .anim-fadeUp-1  { opacity: 0; animation: fadeUp .8s cubic-bezier(.2,.7,.2,1) .05s forwards; }
+  .anim-fadeUp-2  { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.7,.2,1) .14s forwards; }
+  .anim-fadeUp-3  { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.7,.2,1) .26s forwards; }
+  .anim-fadeUp-4  { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.7,.2,1) .38s forwards; }
+  .anim-fadeUp-5  { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.7,.2,1) .5s forwards; }
+  .anim-fadeUp-6  { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.7,.2,1) .62s forwards; }
+  .anim-fadeUp-7  { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.7,.2,1) .74s forwards; }
+  .anim-fadeUp-16 { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.7,.2,1) .16s forwards; }
+  .anim-fadeUp-30 { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.7,.2,1) .3s forwards; }
+
+  /* Pink → purple gradient text */
+  .text-grad {
+    background-image: linear-gradient(90deg, #ff3b6b, #b15bff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+.underline-draw {
+  stroke-dasharray: 330;
+  stroke-dashoffset: 330;
+  animation: draw 1.1s cubic-bezier(.4,0,.2,1) 1s forwards;
+}
+
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity .9s cubic-bezier(.2,.7,.2,1),
+    transform .9s cubic-bezier(.2,.7,.2,1);
+}
+[data-reveal][data-revealed="true"] {
+  opacity: 1;
+  transform: none;
+}
+
+@media print {
+  [data-noprint] { display: none !important; }
+  body { background: #ffffff !important; }
+}
