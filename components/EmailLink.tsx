@@ -4,15 +4,14 @@ import { useEmail } from "./use-email";
 
 interface Props {
   className?: string;
-  style?: React.CSSProperties;
   /** Default body for the case when JS hasn't loaded. */
   children?: React.ReactNode;
 }
 
-export default function EmailLink({ className, style, children }: Props) {
+export default function EmailLink({ className, children }: Props) {
   const { addr, href } = useEmail();
   return (
-    <a href={href} className={className} style={style}>
+    <a href={href} className={className}>
       {children ?? addr}
     </a>
   );

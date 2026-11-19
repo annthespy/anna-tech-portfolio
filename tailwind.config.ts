@@ -40,7 +40,6 @@ const config: Config = {
         sheet: "#ffffff",
         "sheet-line": "#ececec",
         "sheet-line-2": "#ededed",
-        "sheet-line-3": "#e2e2e2",
         "sheet-ink": "#1c1a16",
         "sheet-ink-2": "#37332c",
         "sheet-ink-3": "#52504a",
@@ -51,11 +50,6 @@ const config: Config = {
         mono: ["'JetBrains Mono'", "ui-monospace", "monospace"],
       },
       keyframes: {
-        fadeUp: {
-          from: { opacity: "0", transform: "translateY(28px)" },
-          to: { opacity: "1", transform: "translateY(0)" },
-        },
-        draw: { to: { strokeDashoffset: "0" } },
         marquee: {
           from: { transform: "translateX(0)" },
           to: { transform: "translateX(-50%)" },

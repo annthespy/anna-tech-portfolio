@@ -1,7 +1,7 @@
 import Link from "next/link";
 import EmailLink from "./EmailLink";
 
-type Current = "home" | "work" | "about" | "contact";
+type Current = "home" | "work" | "about";
 
 interface Props {
   current?: Current;
@@ -91,14 +91,12 @@ export default function SiteFooter({ current = "home" }: Props) {
                   About
                 </Link>
               )}
-              {current !== "contact" && (
-                <Link
-                  href="/contact"
-                  className="text-[15px] text-text-3 no-underline transition-colors duration-300 hover:text-accent"
-                >
-                  Contact
-                </Link>
-              )}
+              <Link
+                href="/contact"
+                className="text-[15px] text-text-3 no-underline transition-colors duration-300 hover:text-accent"
+              >
+                Contact
+              </Link>
             </div>
           </div>
         </div>
