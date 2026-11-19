@@ -1,9 +1,28 @@
+import type { Metadata } from "next";
 import SiteHeader from "@/components/SiteHeader";
 import CompactFooter from "@/components/CompactFooter";
 import RevealOnScroll from "@/components/RevealOnScroll";
 import RadialGlow from "@/components/RadialGlow";
 import ContactForm from "@/components/ContactForm";
 import EmailLink, { EmailText } from "@/components/EmailLink";
+
+export const metadata: Metadata = {
+  title: "Contact",
+  description:
+    "Contact Anna Makagonov about a lead or tech-lead role, or about shipping software at scale.",
+  alternates: { canonical: "/contact" },
+  openGraph: {
+    url: "/contact",
+    images: [
+      {
+        url: "/og",
+        width: 1200,
+        height: 630,
+        alt: "Anna Makagonov — Lead Software Engineer",
+      },
+    ],
+  },
+};
 
 export default function ContactPage() {
   return (

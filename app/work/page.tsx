@@ -1,9 +1,28 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import RevealOnScroll from "@/components/RevealOnScroll";
 import ImageSlot from "@/components/ImageSlot";
 import RadialGlow from "@/components/RadialGlow";
+
+export const metadata: Metadata = {
+  title: "Work",
+  description:
+    "Selected work by Anna Makagonov: founding engineer on Sphere, tech lead on MSG.com, a $1M suites product, payments at scale, and AI tools.",
+  alternates: { canonical: "/work" },
+  openGraph: {
+    url: "/work",
+    images: [
+      {
+        url: "/og",
+        width: 1200,
+        height: 630,
+        alt: "Anna Makagonov — Lead Software Engineer",
+      },
+    ],
+  },
+};
 
 const tag =
   "rounded-full border border-edge-3 px-[12px] py-[6px] font-mono text-[11px] text-text-4";

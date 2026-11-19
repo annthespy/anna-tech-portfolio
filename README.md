@@ -68,7 +68,7 @@ Configured in `tailwind.config.ts` under `theme.extend`:
 | `text`           | `#ffffff`                        |
 | `muted`          | `#a9a9b2` (body copy)            |
 | `muted-3`        | `#8d8d96` (secondary labels)     |
-| `muted-4`        | `#6e6e77` (tertiary labels)      |
+| `muted-4`        | `#83838c` (tertiary labels)      |
 | `line`           | `rgba(255,255,255,0.07)` (hair)  |
 | `edge-3`         | `#2e2e34` (button outlines)      |
 | `accent`         | `#ff3b6b` (hot pink)             |

@@ -1,10 +1,29 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import PrintButton from "@/components/PrintButton";
 import EmailLink, { EmailText } from "@/components/EmailLink";
 
+export const metadata: Metadata = {
+  title: "Résumé",
+  description:
+    "Résumé of Anna Makagonov, lead software engineer and tech lead at MSG Entertainment.",
+  alternates: { canonical: "/resume" },
+  openGraph: {
+    url: "/resume",
+    images: [
+      {
+        url: "/og",
+        width: 1200,
+        height: 630,
+        alt: "Anna Makagonov — Lead Software Engineer",
+      },
+    ],
+  },
+};
+
 function SheetSectionHeader({ children }: { children: React.ReactNode }) {
   return (
-    <div className="mb-4 border-b border-sheet-line pb-[10px] font-mono text-[11px] uppercase tracking-[0.14em] text-accent">
+    <div className="mb-4 border-b border-sheet-line pb-[10px] font-mono text-[11px] uppercase tracking-[0.14em] text-sheet-accent">
       {children}
     </div>
   );
@@ -254,12 +273,12 @@ export default function ResumePage() {
                       2021 — Present
                     </span>
                   </div>
-                  <div className="mt-1 text-[13px] font-semibold tracking-[0.02em] text-accent">
+                  <div className="mt-1 text-[13px] font-semibold tracking-[0.02em] text-sheet-accent">
                     Lead Software Engineer / Tech Lead
                   </div>
                   <div className="mt-[14px] flex flex-col gap-[9px]">
                     <div className="flex items-baseline gap-[11px] text-[14.5px] leading-[1.55] text-sheet-ink-2">
-                      <span className="shrink-0 font-mono text-[11px] text-accent">
+                      <span className="shrink-0 font-mono text-[11px] text-sheet-accent">
                         →
                       </span>
                       <span>
@@ -272,7 +291,7 @@ export default function ResumePage() {
                       </span>
                     </div>
                     <div className="flex items-baseline gap-[11px] text-[14.5px] leading-[1.55] text-sheet-ink-2">
-                      <span className="shrink-0 font-mono text-[11px] text-accent">
+                      <span className="shrink-0 font-mono text-[11px] text-sheet-accent">
                         →
                       </span>
                       <span>
@@ -284,7 +303,7 @@ export default function ResumePage() {
                       </span>
                     </div>
                     <div className="flex items-baseline gap-[11px] text-[14.5px] leading-[1.55] text-sheet-ink-2">
-                      <span className="shrink-0 font-mono text-[11px] text-accent">
+                      <span className="shrink-0 font-mono text-[11px] text-sheet-accent">
                         →
                       </span>
                       <span>
@@ -300,7 +319,7 @@ export default function ResumePage() {
                       </span>
                     </div>
                     <div className="flex items-baseline gap-[11px] text-[14.5px] leading-[1.55] text-sheet-ink-2">
-                      <span className="shrink-0 font-mono text-[11px] text-accent">
+                      <span className="shrink-0 font-mono text-[11px] text-sheet-accent">
                         →
                       </span>
                       <span>
@@ -311,7 +330,7 @@ export default function ResumePage() {
                       </span>
                     </div>
                     <div className="flex items-baseline gap-[11px] text-[14.5px] leading-[1.55] text-sheet-ink-2">
-                      <span className="shrink-0 font-mono text-[11px] text-accent">
+                      <span className="shrink-0 font-mono text-[11px] text-sheet-accent">
                         →
                       </span>
                       <span>

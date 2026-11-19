@@ -1,9 +1,28 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import RevealOnScroll from "@/components/RevealOnScroll";
 import ImageSlot from "@/components/ImageSlot";
 import RadialGlow from "@/components/RadialGlow";
+
+export const metadata: Metadata = {
+  title: "About",
+  description:
+    "Anna Makagonov is a lead software engineer and tech lead at MSG Entertainment, founding engineer on Sphere and tech lead on MSG.com.",
+  alternates: { canonical: "/about" },
+  openGraph: {
+    url: "/about",
+    images: [
+      {
+        url: "/og",
+        width: 1200,
+        height: 630,
+        alt: "Anna Makagonov — Lead Software Engineer",
+      },
+    ],
+  },
+};
 
 const venues = [
   "Madison Square Garden",

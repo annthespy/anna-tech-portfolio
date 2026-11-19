@@ -19,8 +19,8 @@ const config: Config = {
         muted: "#a9a9b2",
         "muted-2": "#9a9aa2",
         "muted-3": "#8d8d96",
-        "muted-4": "#6e6e77",
-        "muted-5": "#5c5c64",
+        "muted-4": "#83838c",
+        "muted-5": "#7c7c85",
         "muted-6": "#4a4a52",
         // Borders / hairlines
         line: "rgba(255,255,255,0.07)",
@@ -43,7 +43,8 @@ const config: Config = {
         "sheet-ink": "#1c1a16",
         "sheet-ink-2": "#37332c",
         "sheet-ink-3": "#52504a",
-        "sheet-muted": "#8a8576",
+        "sheet-muted": "#746f62",
+        "sheet-accent": "#cc2f56",
       },
       fontFamily: {
         sans: ["Outfit", "ui-sans-serif", "system-ui", "sans-serif"],

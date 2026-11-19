@@ -1,17 +1,36 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
+const title = "Anna Makagonov — Lead Software Engineer";
+const description =
+  "Lead software engineer & tech lead at MSG Entertainment. Founding engineer on Sphere, tech lead on MSG.com, and builder of AI-native tooling.";
+
 export const metadata: Metadata = {
-  title: "Anna Makagonov — Lead Software Engineer",
-  description:
-    "Lead software engineer & tech lead at MSG Entertainment. Founding engineer on Sphere, tech lead on MSG.com, and builder of AI-native tooling.",
   metadataBase: new URL("https://annthe.dev"),
+  title: {
+    default: title,
+    template: "%s — Anna Makagonov",
+  },
+  description,
+  alternates: { canonical: "/" },
   openGraph: {
-    title: "Anna Makagonov — Lead Software Engineer",
+    title: {
+      default: title,
+      template: "%s — Anna Makagonov",
+    },
     description: "Building the software behind unforgettable live experiences.",
-    url: "https://annthe.dev",
+    url: "/",
     siteName: "Anna Makagonov",
+    locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "/og",
+        width: 1200,
+        height: 630,
+        alt: title,
+      },
+    ],
   },
 };
 
