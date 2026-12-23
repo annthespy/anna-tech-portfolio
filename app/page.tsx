@@ -6,7 +6,6 @@ import RevealOnScroll from "@/components/RevealOnScroll";
 import AnimatedCount from "@/components/AnimatedCount";
 import ImageSlot from "@/components/ImageSlot";
 import RadialGlow from "@/components/RadialGlow";
-
 export const metadata: Metadata = {
   title: {
     absolute: "Anna Makagonov — Lead Software Engineer",
@@ -24,9 +23,6 @@ export const metadata: Metadata = {
     ],
   },
 };
-
-const tag =
-  "rounded-full border border-edge-3 px-[12px] py-[6px] font-mono text-[11px] text-text-4";
 
 const marqueeItems = [
   "Madison Square Garden",
@@ -62,7 +58,7 @@ function MarqueeRow({ ariaHidden = false }: { ariaHidden?: boolean }) {
 
 export default function HomePage() {
   return (
-    <div className="relative min-h-screen overflow-x-hidden bg-bg">
+    <div className="relative min-h-screen overflow-x-clip bg-bg">
       <RevealOnScroll />
       <SiteHeader />
 
@@ -82,14 +78,8 @@ export default function HomePage() {
           height={600}
         />
         <div className="relative z-[1]">
-          <div className="anim-fadeUp-1 flex flex-wrap items-center gap-[14px] font-mono text-[13px] uppercase tracking-[0.2em] text-muted-2">
-            <span className="text-accent">Lead Software Engineer</span>
-            <span className="inline-block h-px w-6 bg-edge-4" />
-            Tech Lead @ MSG Entertainment
-          </div>
-
           <h1
-            className="mt-[clamp(22px,3vw,40px)] max-w-[15ch] font-semibold text-text"
+            className="max-w-[15ch] font-semibold text-text"
             style={{
               fontSize: "clamp(46px,8.4vw,118px)",
               lineHeight: "0.99",
@@ -124,7 +114,7 @@ export default function HomePage() {
                 </svg>
               </span>
             </span>
-            <span className="anim-fadeUp-4 block">live experiences.</span>
+            <span className="anim-fadeUp-4 block">live experiences</span>
           </h1>
 
           <div
@@ -135,14 +125,28 @@ export default function HomePage() {
               className="anim-fadeUp-5 m-0 max-w-[46ch] text-muted"
               style={{ fontSize: "clamp(16px,1.5vw,19px)", lineHeight: "1.62" }}
             >
-              I&apos;m Anna — a lead engineer and tech lead at MSG
-              Entertainment. Founding engineer on{" "}
-              <span className="border-b border-accent text-text">Sphere</span>,
-              tech lead on{" "}
-              <span className="border-b border-accent text-text">MSG.com</span>
-              , and a builder of AI tooling on the side.
+              I&apos;m Anna, a lead engineer at MSG Entertainment. I built{" "}
+              <a
+                href="https://www.thesphere.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="border-b border-accent text-text no-underline transition-colors duration-300 hover:text-accent"
+              >
+                thesphere.com
+              </a>{" "}
+              from 0 to 1, lead technical design for{" "}
+              <a
+                href="https://www.msg.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="border-b border-accent text-text no-underline transition-colors duration-300 hover:text-accent"
+              >
+                msg.com
+              </a>
+              ,
+              and build AI tools on the side.
             </p>
-            <div className="anim-fadeUp-6 flex flex-wrap gap-[14px]">
+            <div className="anim-fadeUp-6 flex flex-wrap items-center justify-center gap-[14px] self-center">
               <Link
                 href="/work"
                 className="inline-flex items-center gap-[10px] rounded-full bg-accent px-[22px] py-[15px] font-mono text-[12px] uppercase tracking-[0.08em] text-text no-underline transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_12px_30px_-10px_rgba(255,59,107,0.6)]"
@@ -157,35 +161,18 @@ export default function HomePage() {
               </Link>
             </div>
           </div>
-
-          <div className="anim-fadeUp-7 mt-[clamp(40px,5vw,72px)] flex flex-wrap items-center justify-between gap-5 font-mono text-[11.5px] uppercase tracking-[0.14em] text-muted-4">
-            <div className="flex flex-wrap items-center gap-[22px]">
-              <span>◷ Jersey City, NJ</span>
-              <span className="inline-flex items-center gap-2 text-muted-3">
-                <span
-                  className="inline-block h-[7px] w-[7px] animate-blink-fast rounded-full bg-green"
-                  style={{ boxShadow: "0 0 10px #3ee08f" }}
-                />
-                Open to lead roles
-              </span>
-            </div>
-            <div className="flex items-center gap-[9px]">
-              Scroll
-              <span
-                className="relative inline-block h-[22px] w-[14px] rounded-[8px]"
-                style={{ border: "1px solid #3a3a40" }}
-              >
-                <span className="absolute left-1/2 top-[5px] -ml-[1.5px] h-[3px] w-[3px] animate-scrolldot rounded-full bg-accent" />
-              </span>
-            </div>
-          </div>
         </div>
       </section>
 
       {/* MARQUEE */}
       <section className="overflow-hidden border-y border-line bg-bg-2">
-        <div className="mx-auto max-w-[1280px] px-10 pt-[18px] font-mono text-[11px] uppercase tracking-[0.22em] text-muted-5">
-          Trusted on stages for
+        <div
+          data-reveal
+          className="mx-auto max-w-[1280px] px-10 pt-[30px]"
+        >
+          <p className="m-0 font-mono text-[12px] uppercase tracking-[0.12em] text-muted-3">
+            Live across MSG&apos;s venues &amp; teams
+          </p>
         </div>
         <div className="flex w-max animate-marquee py-[18px] pb-[22px]">
           <MarqueeRow />
@@ -193,162 +180,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* SELECTED WORK */}
-      <section
-        className="mx-auto max-w-[1280px] px-10"
-        style={{
-          paddingTop: "clamp(64px,8vw,118px)",
-          paddingBottom: "clamp(20px,3vw,40px)",
-        }}
-      >
-        <div data-reveal className="flex flex-wrap items-baseline justify-between gap-5">
-          <h2
-            className="m-0 font-semibold text-text"
-            style={{
-              fontSize: "clamp(34px,5vw,62px)",
-              lineHeight: "1",
-              letterSpacing: "-0.03em",
-            }}
-          >
-            Selected work
-          </h2>
-          <span className="font-mono text-[12px] uppercase tracking-[0.14em] text-muted-4">
-            [ 01 — 03 ]
-          </span>
-        </div>
-
-        {/* Project 01 - Sphere */}
-        <Link
-          href="/work"
-          data-reveal
-          className="group mt-[clamp(28px,3vw,44px)] grid items-center gap-[clamp(28px,4vw,56px)] border-t border-line-2 py-[clamp(40px,5vw,60px)] text-text no-underline transition-colors duration-300 hover:text-accent"
-          style={{ gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))" }}
-        >
-          <div>
-            <div className="flex items-center gap-4 font-mono text-[12px] uppercase tracking-[0.1em] text-muted-4">
-              <span className="text-[14px] text-accent">01</span>
-              <span className="h-px w-[30px] bg-edge-4" />
-              <span className="text-muted-3">Founding Engineer · 2021–23</span>
-            </div>
-            <h3
-              className="m-0 mt-[14px] font-semibold transition-colors duration-300"
-              style={{
-                fontSize: "clamp(40px,6vw,74px)",
-                lineHeight: "1.0",
-                letterSpacing: "-0.035em",
-              }}
-            >
-              Sphere
-            </h3>
-            <p className="mt-[18px] max-w-[48ch] text-[16px] leading-[1.62] text-muted">
-              Founding engineer on thesphere.com — building the digital front
-              door for the world&apos;s most advanced immersive venue, from zero
-              to launch under intense scale and deadline pressure.
-            </p>
-            <div className="mt-[22px] flex flex-wrap gap-2">
-              <span className={tag}>Next.js</span>
-              <span className={tag}>TypeScript</span>
-              <span className={tag}>AWS</span>
-            </div>
-          </div>
-          <ImageSlot placeholder="Sphere screenshot" />
-        </Link>
-
-        {/* Project 02 - MSG.com (image left) */}
-        <Link
-          href="/work"
-          data-reveal
-          className="grid items-center gap-[clamp(28px,4vw,56px)] border-t border-line-2 py-[clamp(40px,5vw,60px)] text-text no-underline transition-colors duration-300 hover:text-accent"
-          style={{ gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))" }}
-        >
-          <div className="order-2">
-            <div className="flex items-center gap-4 font-mono text-[12px] uppercase tracking-[0.1em] text-muted-4">
-              <span className="text-[14px] text-accent">02</span>
-              <span className="h-px w-[30px] bg-edge-4" />
-              <span className="text-muted-3">Tech Lead · 2023–Now</span>
-            </div>
-            <h3
-              className="m-0 mt-[14px] font-semibold transition-colors duration-300"
-              style={{
-                fontSize: "clamp(40px,6vw,74px)",
-                lineHeight: "1.0",
-                letterSpacing: "-0.035em",
-              }}
-            >
-              MSG.com
-            </h3>
-            <p className="mt-[18px] max-w-[48ch] text-[16px] leading-[1.62] text-muted">
-              Tech lead on the flagship web platform serving millions of fans
-              across MSG&apos;s iconic venues — owning architecture, performance,
-              and the roadmap while mentoring the team that ships it.
-            </p>
-            <div className="mt-[22px] flex flex-wrap gap-2">
-              <span className={tag}>React</span>
-              <span className={tag}>Node.js</span>
-              <span className={tag}>Tech Lead</span>
-            </div>
-          </div>
-          <ImageSlot placeholder="MSG.com screenshot" className="order-1" />
-        </Link>
-
-        {/* Project 03 - Suites */}
-        <Link
-          href="/work"
-          data-reveal
-          className="grid items-center gap-[clamp(28px,4vw,56px)] border-y border-line-2 py-[clamp(40px,5vw,60px)] text-text no-underline transition-colors duration-300 hover:text-accent"
-          style={{ gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))" }}
-        >
-          <div>
-            <div className="flex items-center gap-4 font-mono text-[12px] uppercase tracking-[0.1em] text-muted-4">
-              <span className="text-[14px] text-accent">03</span>
-              <span className="h-px w-[30px] bg-edge-4" />
-              <span className="text-muted-3">Lead Engineer · Revenue</span>
-            </div>
-            <h3
-              className="m-0 mt-[14px] font-semibold transition-colors duration-300"
-              style={{
-                fontSize: "clamp(40px,6vw,74px)",
-                lineHeight: "1.02",
-                letterSpacing: "-0.035em",
-              }}
-            >
-              Single Event Suites
-            </h3>
-            <p className="mt-[18px] max-w-[48ch] text-[16px] leading-[1.62] text-muted">
-              Led the build of a premium suite-booking experience that
-              generated over{" "}
-              <span className="border-b border-accent text-text">
-                $1M in revenue
-              </span>{" "}
-              — plus a FreedomPay integration that made checkout fast, secure,
-              and reliable.
-            </p>
-            <div className="mt-[22px] flex flex-wrap gap-2">
-              <span className={tag}>React</span>
-              <span className={tag}>FreedomPay</span>
-              <span className={tag}>Payments</span>
-            </div>
-          </div>
-          <ImageSlot placeholder="Suites screenshot" />
-        </Link>
-
-        <div data-reveal className="mt-[clamp(32px,3.5vw,48px)]">
-          <Link
-            href="/work"
-            className="inline-flex items-center gap-[11px] border-b border-text pb-[5px] font-mono text-[12px] uppercase tracking-[0.1em] text-text no-underline transition-colors duration-300 hover:border-accent hover:text-accent"
-          >
-            See all projects, incl. AI work <span>→</span>
-          </Link>
-        </div>
-      </section>
-
       {/* BY THE NUMBERS */}
       <section
         className="relative overflow-hidden border-t border-line"
-        style={{
-          background: "linear-gradient(180deg, #0a0a0d, #050506)",
-          marginTop: "clamp(56px,7vw,100px)",
-        }}
+        style={{ background: "linear-gradient(180deg, #0a0a0d, #050506)" }}
       >
         <RadialGlow
           variant="purple-br"
@@ -358,27 +193,22 @@ export default function HomePage() {
         />
         <div
           className="relative mx-auto max-w-[1280px] px-10"
-          style={{ paddingTop: "clamp(64px,8vw,110px)", paddingBottom: "clamp(64px,8vw,110px)" }}
+          style={{ paddingTop: "85px", paddingBottom: "85px" }}
         >
           <div
             data-reveal
-            className="mb-[clamp(36px,4vw,56px)] flex items-center gap-[14px] font-mono text-[12px] uppercase tracking-[0.2em] text-muted-3"
+            className="mb-[clamp(36px,4vw,56px)] font-mono text-[12px] uppercase tracking-[0.2em] text-muted-3"
           >
-            <span
-              className="h-[7px] w-[7px] rounded-full bg-accent"
-              style={{ boxShadow: "0 0 10px #ff3b6b" }}
-            />
             By the numbers
           </div>
           <div
-            className="grid gap-[clamp(36px,4vw,48px)]"
-            style={{ gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))" }}
+            className="grid grid-cols-1 gap-[clamp(36px,4vw,48px)] sm:grid-cols-2 xl:grid-cols-4"
           >
-            <div data-reveal>
+            <div data-reveal style={{ containerType: "inline-size" }}>
               <div
                 className="text-grad font-semibold"
                 style={{
-                  fontSize: "clamp(58px,8vw,100px)",
+                  fontSize: "min(100px, 22cqw, 13vw)",
                   lineHeight: "0.92",
                   letterSpacing: "-0.04em",
                 }}
@@ -386,14 +216,14 @@ export default function HomePage() {
                 <AnimatedCount target={1_000_000} format="money" initial="$1M+" />
               </div>
               <div className="mt-[14px] max-w-[24ch] text-[15px] leading-[1.5] text-muted">
-                in revenue driven by the Single Event Suites app
+                in annual revenue driven by the Single Event Suites app
               </div>
             </div>
-            <div data-reveal>
+            <div data-reveal style={{ containerType: "inline-size" }}>
               <div
                 className="font-semibold text-text"
                 style={{
-                  fontSize: "clamp(58px,8vw,100px)",
+                  fontSize: "min(100px, 22cqw, 13vw)",
                   lineHeight: "0.92",
                   letterSpacing: "-0.04em",
                 }}
@@ -404,11 +234,11 @@ export default function HomePage() {
                 iconic venues &amp; teams shipped for, from the Garden to Sphere
               </div>
             </div>
-            <div data-reveal>
+            <div data-reveal style={{ containerType: "inline-size" }}>
               <div
                 className="font-semibold text-text"
                 style={{
-                  fontSize: "clamp(48px,6.4vw,82px)",
+                  fontSize: "min(82px, 14cqw, 9vw)",
                   lineHeight: "0.96",
                   letterSpacing: "-0.035em",
                 }}
@@ -417,6 +247,21 @@ export default function HomePage() {
               </div>
               <div className="mt-[14px] max-w-[24ch] text-[15px] leading-[1.5] text-muted">
                 engineer on thesphere.com, from first commit to launch
+              </div>
+            </div>
+            <div data-reveal style={{ containerType: "inline-size" }}>
+              <div
+                className="font-semibold text-text"
+                style={{
+                  fontSize: "min(82px, 14cqw, 9vw)",
+                  lineHeight: "0.96",
+                  letterSpacing: "-0.035em",
+                }}
+              >
+                Zero
+              </div>
+              <div className="mt-[14px] max-w-[24ch] text-[15px] leading-[1.5] text-muted">
+                downtime on thesphere.com through the Super Bowl traffic surge
               </div>
             </div>
           </div>
@@ -442,7 +287,7 @@ export default function HomePage() {
           >
             How I work
           </h2>
-          <span className="max-w-[34ch] text-right font-mono text-[12px] uppercase tracking-[0.12em] text-muted-4">
+          <span className="max-w-[34ch] text-left font-mono text-[12px] uppercase tracking-[0.12em] text-muted-4">
             Full-stack, product-minded, and increasingly AI-native
           </span>
         </div>
@@ -454,22 +299,46 @@ export default function HomePage() {
             {
               label: "01 / Frontend",
               title: "Interfaces at scale",
-              items: ["React & Next.js", "TypeScript", "Design systems", "Performance"],
+              items: [
+                "React & Next.js",
+                "TypeScript",
+                "Performance",
+                "Accessibility",
+                "SSR & SEO",
+              ],
             },
             {
               label: "02 / Backend",
               title: "Systems & cloud",
-              items: ["Node.js", "AWS", "APIs & integrations", "Payments"],
+              items: [
+                "Node.js",
+                "AWS & serverless",
+                "GraphQL & REST",
+                "Headless CMS",
+                "Search & payments",
+              ],
             },
             {
               label: "03 / Leadership",
               title: "Leading the build",
-              items: ["Tech leadership", "Architecture", "Mentoring", "Roadmapping"],
+              items: [
+                "Tech leadership",
+                "Architecture",
+                "Mentoring",
+                "Code review",
+                "Hiring",
+              ],
             },
             {
               label: "04 / AI",
               title: "AI-native tooling",
-              items: ["LangChain", "MCP", "Claude API", "Agents"],
+              items: [
+                "MCP",
+                "Claude API",
+                "RAG",
+                "Prompt engineering",
+                "LangChain",
+              ],
             },
           ].map((c) => (
             <div key={c.label} data-reveal className="bg-bg-3 px-[26px] py-[30px]">
@@ -496,11 +365,11 @@ export default function HomePage() {
       >
         <div
           data-reveal
-          className="grid items-center gap-[clamp(36px,5vw,64px)] border-t border-line-2 pt-[clamp(48px,6vw,80px)]"
-          style={{ gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))" }}
+          className="grid grid-cols-1 items-center gap-[clamp(36px,5vw,64px)] border-t border-line-2 pt-[clamp(48px,6vw,80px)] md:grid-cols-[minmax(0,380px)_1fr]"
         >
           <ImageSlot
-            placeholder="Headshot"
+            src="/anna-makagonov-headshot.jpg"
+            alt="Anna Makagonov"
             aspect="4/5"
             className="max-w-[380px]"
           />
@@ -516,9 +385,9 @@ export default function HomePage() {
                 letterSpacing: "-0.02em",
               }}
             >
-              From a Hack Reactor bootcamp to leading engineering on some of
-              the most iconic stages in the world — I build products that
-              millions of fans actually{" "}
+              I lead technical design and build web products for some of the
+              most iconic stages in the world, from the first line of
+              architecture to the features millions of fans actually{" "}
               <span className="text-grad">touch</span>.
             </p>
             <Link
@@ -531,7 +400,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <SiteFooter current="home" />
+      <SiteFooter />
     </div>
   );
 }

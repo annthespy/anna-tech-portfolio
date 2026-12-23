@@ -5,6 +5,7 @@ import RevealOnScroll from "@/components/RevealOnScroll";
 import RadialGlow from "@/components/RadialGlow";
 import ContactForm from "@/components/ContactForm";
 import EmailLink, { EmailText } from "@/components/EmailLink";
+import ResumePdfLink from "@/components/ResumePdfLink";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="flex min-h-screen flex-col overflow-x-hidden bg-bg">
+    <div className="flex min-h-screen flex-col overflow-x-clip bg-bg">
       <RevealOnScroll />
       <SiteHeader active="contact" />
 
@@ -74,6 +75,7 @@ export default function ContactPage() {
             Hiring for a lead or tech-lead role, building something ambitious,
             or just want to compare notes on shipping at scale? Drop me a line.
           </p>
+          <ResumePdfLink className="anim-fadeUp-30 mt-[clamp(28px,3vw,40px)] inline-flex items-center rounded-full bg-text px-[22px] py-[15px] font-mono text-[12px] tracking-[0.08em] text-bg no-underline transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_6px_18px_-6px_rgba(255,255,255,0.4)]" />
         </div>
       </section>
 
@@ -151,27 +153,7 @@ export default function ContactPage() {
                 </span>
               </a>
             </div>
-            <div className="mt-9 grid grid-cols-2 gap-5">
-              <div className="rounded-[12px] border border-edge-2 bg-bg-3 p-[22px]">
-                <div className="mb-3 font-mono text-[11px] uppercase tracking-[0.12em] text-muted-4">
-                  Based in
-                </div>
-                <div
-                  className="font-semibold text-text"
-                  style={{
-                    fontSize: "23px",
-                    lineHeight: "1.1",
-                    letterSpacing: "-0.02em",
-                  }}
-                >
-                  Jersey City,
-                  <br />
-                  New Jersey
-                </div>
-                <div className="mt-[10px] font-mono text-[11px] text-muted-3">
-                  EST · 40.7178° N
-                </div>
-              </div>
+            <div className="mt-9 grid gap-5">
               <div className="rounded-[12px] border border-edge-2 bg-bg-3 p-[22px]">
                 <div className="mb-3 font-mono text-[11px] uppercase tracking-[0.12em] text-muted-4">
                   Status

@@ -1,6 +1,7 @@
 import Link from "next/link";
+import ResumePdfLink from "./ResumePdfLink";
 
-type NavKey = "work" | "about" | "contact" | "resume";
+type NavKey = "work" | "about" | "contact";
 
 interface Props {
   active?: NavKey;
@@ -24,13 +25,18 @@ export default function SiteHeader({ active }: Props) {
       <div className="mx-auto flex max-w-[1280px] flex-wrap items-center justify-between gap-6 px-10 py-[18px]">
         <Link
           href="/"
-          className="flex items-center gap-[11px] text-[19px] font-semibold tracking-[-0.01em] text-text no-underline"
+          className="flex flex-col text-text no-underline"
         >
-          <span
-            className="inline-block h-[9px] w-[9px] animate-blink rounded-full bg-accent"
-            style={{ boxShadow: "0 0 14px #ff3b6b" }}
-          />
-          Anna Makagonov
+          <span className="flex items-center gap-[12px] text-[35px] font-semibold leading-none tracking-[-0.01em]">
+            <span
+              className="inline-block h-[9px] w-[9px] shrink-0 animate-blink rounded-full bg-accent"
+              style={{ boxShadow: "0 0 14px #ff3b6b" }}
+            />
+            Anna Makagonov
+          </span>
+          <span className="mt-[8px] pl-[21px] font-mono text-[12px] uppercase tracking-[0.2em] text-accent">
+            Lead Software Engineer
+          </span>
         </Link>
         <nav className="flex flex-wrap items-center gap-[30px] font-mono text-[12px] uppercase tracking-[0.12em]">
           <Link
@@ -51,12 +57,7 @@ export default function SiteHeader({ active }: Props) {
           >
             Contact
           </Link>
-          <Link
-            href="/resume"
-            className="rounded-full bg-text px-[17px] py-[10px] font-medium text-bg no-underline transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_6px_18px_-6px_rgba(255,255,255,0.4)]"
-          >
-            Résumé
-          </Link>
+          <ResumePdfLink className="normal-case rounded-full bg-text px-[17px] py-[10px] font-medium text-bg no-underline transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_6px_18px_-6px_rgba(255,255,255,0.4)]" />
         </nav>
       </div>
     </header>

@@ -50,7 +50,6 @@
   .anim-fadeUp-4  { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.7,.2,1) .38s forwards; }
   .anim-fadeUp-5  { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.7,.2,1) .5s forwards; }
   .anim-fadeUp-6  { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.7,.2,1) .62s forwards; }
-  .anim-fadeUp-7  { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.7,.2,1) .74s forwards; }
   .anim-fadeUp-16 { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.7,.2,1) .16s forwards; }
   .anim-fadeUp-30 { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.7,.2,1) .3s forwards; }
 
@@ -79,9 +78,4 @@
 [data-reveal][data-revealed="true"] {
   opacity: 1;
   transform: none;
-}
-
-@media print {
-  [data-noprint] { display: none !important; }
-  body { background: #ffffff !important; }
 }

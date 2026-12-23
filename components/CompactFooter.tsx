@@ -1,6 +1,8 @@
 import Link from "next/link";
+import ResumePdfLink from "./ResumePdfLink";
+import CurrentYear from "./CurrentYear";
 
-type NavKey = "home" | "work" | "about" | "contact" | "resume";
+type NavKey = "home" | "work" | "about" | "contact";
 
 interface Props {
   /** Item to omit from the link list (typically the current page). */
@@ -12,7 +14,6 @@ const items: { key: NavKey; href: string; label: string }[] = [
   { key: "work", href: "/work", label: "Work" },
   { key: "about", href: "/about", label: "About" },
   { key: "contact", href: "/contact", label: "Contact" },
-  { key: "resume", href: "/resume", label: "Résumé" },
 ];
 
 export default function CompactFooter({ omit }: Props) {
@@ -48,12 +49,11 @@ export default function CompactFooter({ omit }: Props) {
                   {i.label}
                 </Link>
               ))}
+            <ResumePdfLink className="normal-case text-muted-2 no-underline transition-colors duration-300 hover:text-accent" />
           </div>
         </div>
         <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-line-3 pt-6 font-mono text-[11px] uppercase tracking-[0.1em] text-muted-5">
-          <span>© 2026 Anna Makagonov</span>
-          <span>annthe.dev</span>
-          <span>Jersey City, NJ</span>
+          <span>© <CurrentYear /> Anna Makagonov</span>
         </div>
       </div>
     </footer>

@@ -5,6 +5,7 @@ import SiteFooter from "@/components/SiteFooter";
 import RevealOnScroll from "@/components/RevealOnScroll";
 import ImageSlot from "@/components/ImageSlot";
 import RadialGlow from "@/components/RadialGlow";
+import ResumePdfLink from "@/components/ResumePdfLink";
 
 export const metadata: Metadata = {
   title: "About",
@@ -23,17 +24,6 @@ export const metadata: Metadata = {
     ],
   },
 };
-
-const venues = [
-  "Madison Square Garden",
-  "Sphere",
-  "Radio City Music Hall",
-  "The Theater at MSG",
-  "Beacon Theatre",
-  "The Chicago Theatre",
-  "New York Knicks",
-  "New York Rangers",
-];
 
 function TimelineItem({
   marker,
@@ -90,26 +80,9 @@ function TimelineItem({
   );
 }
 
-function ToolkitCol({ title, items }: { title: string; items: string[] }) {
-  return (
-    <div data-reveal>
-      <div className="border-t border-line-4 pt-[18px] font-mono text-[11px] uppercase tracking-[0.14em] text-accent">
-        {title}
-      </div>
-      <div className="mt-4 flex flex-col gap-[10px]">
-        {items.map((it) => (
-          <span key={it} className="text-[17px] text-text-2">
-            {it}
-          </span>
-        ))}
-      </div>
-    </div>
-  );
-}
-
 export default function AboutPage() {
   return (
-    <div className="min-h-screen overflow-x-hidden bg-bg">
+    <div className="min-h-screen overflow-x-clip bg-bg">
       <RevealOnScroll />
       <SiteHeader active="about" />
 
@@ -129,13 +102,8 @@ export default function AboutPage() {
           height={520}
         />
         <div className="relative z-[1]">
-          <div className="anim-fadeUp-1 flex flex-wrap items-center gap-[14px] font-mono text-[13px] uppercase tracking-[0.2em] text-muted-2">
-            <span className="text-accent">About</span>
-            <span className="inline-block h-px w-6 bg-edge-4" />
-            Anna Makagonov
-          </div>
           <h1
-            className="anim-fadeUp-16 mt-[clamp(20px,3vw,38px)] max-w-[18ch] font-semibold text-text"
+            className="anim-fadeUp-16 max-w-[18ch] font-semibold text-text"
             style={{
               fontSize: "clamp(40px,6.4vw,94px)",
               lineHeight: "1.04",
@@ -160,7 +128,8 @@ export default function AboutPage() {
         >
           <div className="sticky top-[100px]">
             <ImageSlot
-              placeholder="Headshot"
+              src="/anna-makagonov-headshot.jpg"
+              alt="Anna Makagonov"
               aspect="4/5"
               className="max-w-[420px]"
             />
@@ -172,10 +141,6 @@ export default function AboutPage() {
               <div className="flex justify-between gap-3">
                 <span className="text-muted-5">AT</span>
                 <span>MSG Entertainment</span>
-              </div>
-              <div className="flex justify-between gap-3">
-                <span className="text-muted-5">BASE</span>
-                <span>Jersey City, NJ</span>
               </div>
               <div className="flex justify-between gap-3">
                 <span className="text-muted-5">STATUS</span>
@@ -308,120 +273,16 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* TOOLKIT */}
-      <section
-        className="relative overflow-hidden border-t border-line"
-        style={{ background: "linear-gradient(180deg, #0a0a0d, #050506)" }}
-      >
-        <RadialGlow
-          variant="purple-tl"
-          className="-top-[120px] -left-[80px]"
-          width={500}
-          height={440}
-        />
-        <div
-          className="relative mx-auto max-w-[1280px] px-10"
-          style={{ paddingTop: "clamp(56px,7vw,100px)", paddingBottom: "clamp(56px,7vw,100px)" }}
-        >
-          <div
-            data-reveal
-            className="mb-[clamp(34px,4vw,52px)] flex flex-wrap items-baseline justify-between gap-5"
-          >
-            <h2
-              className="m-0 font-semibold text-text"
-              style={{
-                fontSize: "clamp(32px,4.6vw,56px)",
-                lineHeight: "1",
-                letterSpacing: "-0.03em",
-              }}
-            >
-              The toolkit
-            </h2>
-            <span className="font-mono text-[12px] uppercase tracking-[0.14em] text-muted-3">
-              What I reach for
-            </span>
-          </div>
-          <div
-            className="grid gap-[clamp(28px,3vw,40px)]"
-            style={{ gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))" }}
-          >
-            <ToolkitCol
-              title="Frontend"
-              items={["React", "Next.js", "TypeScript", "Design systems"]}
-            />
-            <ToolkitCol
-              title="Backend & Cloud"
-              items={["Node.js", "AWS", "REST & APIs", "Payments (FreedomPay)"]}
-            />
-            <ToolkitCol
-              title="AI & Agents"
-              items={["LangChain", "MCP", "Claude API", "Agentic tooling"]}
-            />
-            <ToolkitCol
-              title="Leadership"
-              items={[
-                "Tech leadership",
-                "Architecture",
-                "Mentoring",
-                "Roadmapping",
-              ]}
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* VENUES */}
+      {/* CTA */}
       <section
         className="mx-auto max-w-[1280px] px-10"
         style={{ paddingTop: "clamp(56px,7vw,100px)", paddingBottom: "clamp(56px,7vw,100px)" }}
       >
         <div
           data-reveal
-          className="mb-[clamp(30px,4vw,48px)] border-t border-line-5 pt-[22px]"
+          className="flex flex-wrap items-center gap-4"
         >
-          <h2
-            className="m-0 font-semibold text-text"
-            style={{
-              fontSize: "clamp(32px,4.6vw,56px)",
-              lineHeight: "1",
-              letterSpacing: "-0.03em",
-            }}
-          >
-            Names on the marquee
-          </h2>
-          <p className="mt-[14px] font-mono text-[12px] uppercase tracking-[0.12em] text-muted-3">
-            Venues &amp; teams my work has shipped for
-          </p>
-        </div>
-        <div
-          className="grid gap-px overflow-hidden rounded-[14px] border border-edge-1 bg-edge-1"
-          style={{ gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))" }}
-        >
-          {venues.map((v) => (
-            <div
-              key={v}
-              data-reveal
-              className="bg-bg-3 px-[26px] py-[30px] font-semibold text-text"
-              style={{
-                fontSize: "clamp(22px,2.2vw,29px)",
-                lineHeight: "1.14",
-                letterSpacing: "-0.025em",
-              }}
-            >
-              {v}
-            </div>
-          ))}
-        </div>
-        <div
-          data-reveal
-          className="mt-[clamp(40px,5vw,68px)] flex flex-wrap items-center gap-4"
-        >
-          <Link
-            href="/resume"
-            className="inline-flex items-center gap-[10px] rounded-full bg-accent px-[22px] py-[15px] font-mono text-[12px] uppercase tracking-[0.08em] text-text no-underline transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_12px_30px_-10px_rgba(255,59,107,0.6)]"
-          >
-            View résumé <span className="text-[15px]">→</span>
-          </Link>
+          <ResumePdfLink className="inline-flex items-center rounded-full bg-accent px-[22px] py-[15px] font-mono text-[12px] tracking-[0.08em] text-text no-underline transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_12px_30px_-10px_rgba(255,59,107,0.6)]" />
           <Link
             href="/contact"
             className="inline-flex items-center gap-[10px] rounded-full border border-edge-3 bg-transparent px-[22px] py-[15px] font-mono text-[12px] uppercase tracking-[0.08em] text-text no-underline transition-colors duration-300 hover:border-accent hover:text-accent"
@@ -431,7 +292,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <SiteFooter current="about" />
+      <SiteFooter />
     </div>
   );
 }

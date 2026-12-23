@@ -1,11 +1,13 @@
 # Anna Makagonov — Portfolio (Next.js)
 
-A five-page **dark-mode** editorial portfolio site built with **Next.js 14
+A four-page **dark-mode** editorial portfolio site built with **Next.js 14
 (App Router)**, **TypeScript**, and **Tailwind CSS**. It's a faithful port
 of the revised Claude-designed `.dc.html` reference into an idiomatic
 React/Next app.
 
-**Pages:** Home, Work, About, Contact, Résumé.
+**Pages:** Home, Work, About, Contact. The résumé is a one-page text PDF,
+`public/Anna-Makagonov-Resume.pdf`, linked from the nav and from Home,
+About, and Contact.
 
 **Visual language:** near-black surfaces (`#050506`), hot-pink accent
 (`#ff3b6b`) with a pink → purple (`#b15bff`) gradient on key words, pill
@@ -35,12 +37,13 @@ Open <http://localhost:3000>.
 ```
 app/
   layout.tsx        Root layout (fonts, metadata)
-  globals.css       Tailwind base + scroll-reveal + print rules
+  globals.css       Tailwind base + scroll-reveal
   page.tsx          Home
   work/page.tsx     Selected Work + AI side projects
-  about/page.tsx    Bio, timeline, toolkit, venues
+  about/page.tsx    Bio, timeline
   contact/page.tsx  Contact form (mailto) + direct links
-  resume/page.tsx   Print-optimized résumé (with “Save PDF” button)
+public/
+  Anna-Makagonov-Resume.pdf   One-page, text-based résumé
 components/
   SiteHeader.tsx    Sticky top nav (per-page active state)
   SiteFooter.tsx    Big “Let’s talk” footer (Home, Work, About)
@@ -50,7 +53,7 @@ components/
   AnimatedCount.tsx   Easing counter for the “By the numbers” stats
   ImageSlot.tsx       Drop-in image placeholder (set `src` to fill)
   ContactForm.tsx     Client-side form that opens a mailto: draft
-  PrintButton.tsx     `window.print()` trigger on the résumé page
+  ResumePdfLink.tsx   “Résumé ↓ PDF” link (opens in a new tab)
   EmailLink.tsx       Runtime-assembled mailto: link (anti-scraper)
   use-email.ts        Hook backing `EmailLink`
 ```
@@ -74,15 +77,13 @@ Configured in `tailwind.config.ts` under `theme.extend`:
 | `accent`         | `#ff3b6b` (hot pink)             |
 | `accent-2`       | `#b15bff` (purple, gradient end) |
 | `green`          | `#3ee08f` (“available” dot)      |
-| `sheet`          | `#ffffff` (résumé printable)     |
-| `sheet-ink`      | `#1c1a16`                        |
 
 The `.text-grad` utility renders the pink→purple gradient on accent words.
 
 **Fonts** — **Outfit** (display + body, weights 300–700), **JetBrains Mono**
 (labels & metadata), both loaded from Google Fonts in `app/layout.tsx`.
 
-**Max content width** — `1280px` (résumé page uses `1000px`).
+**Max content width** — `1280px`.
 
 ## Notable mechanics carried over
 
@@ -96,9 +97,6 @@ The `.text-grad` utility renders the pink→purple gradient on accent words.
   runtime by `useEmail()` so CDN/scraper rewrites can't snag it before render.
 - **Marquee.** The “Trusted on stages for” strip uses a pure-CSS
   `keyframes marquee` running on two duplicated rows.
-- **Print mode.** The résumé page hides nav + tip strip via
-  `[data-noprint]` and forces a white background, so the on-screen sheet
-  prints cleanly as a PDF.
 
 ## Filling in the project screenshots
 

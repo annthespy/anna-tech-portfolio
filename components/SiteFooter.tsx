@@ -1,16 +1,12 @@
 import Link from "next/link";
 import EmailLink from "./EmailLink";
-
-type Current = "home" | "work" | "about";
-
-interface Props {
-  current?: Current;
-}
+import ResumePdfLink from "./ResumePdfLink";
+import CurrentYear from "./CurrentYear";
 
 /**
  * Big "Let's talk" footer used on Home, Work, About.
  */
-export default function SiteFooter({ current = "home" }: Props) {
+export default function SiteFooter() {
   return (
     <footer className="border-t border-line bg-bg-2 text-text">
       <div className="mx-auto max-w-[1280px] px-10 pb-[clamp(32px,4vw,44px)] pt-[clamp(64px,8vw,104px)]">
@@ -19,14 +15,14 @@ export default function SiteFooter({ current = "home" }: Props) {
         </div>
         <Link
           href="/contact"
-          className="mt-[18px] block max-w-[16ch] font-semibold text-text no-underline transition-colors duration-300 hover:text-accent"
+          className="mt-[18px] block max-w-[22ch] font-semibold text-text no-underline transition-colors duration-300 hover:text-accent"
           style={{
-            fontSize: "clamp(38px,7vw,90px)",
-            lineHeight: "1.02",
-            letterSpacing: "-0.035em",
+            fontSize: "clamp(28px,4.4vw,56px)",
+            lineHeight: "1.08",
+            letterSpacing: "-0.03em",
           }}
         >
-          Let&apos;s build something unforgettable. <span>→</span>
+          Let&apos;s build something unforgettable <span>→</span>
         </Link>
 
         <div
@@ -64,47 +60,16 @@ export default function SiteFooter({ current = "home" }: Props) {
           </div>
           <div>
             <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[0.14em] text-muted-4">
-              Navigate
+              Résumé
             </div>
-            <div className="flex flex-col gap-[9px]">
-              {current !== "home" && (
-                <Link
-                  href="/"
-                  className="text-[15px] text-text-3 no-underline transition-colors duration-300 hover:text-accent"
-                >
-                  Home
-                </Link>
-              )}
-              {current !== "work" && (
-                <Link
-                  href="/work"
-                  className="text-[15px] text-text-3 no-underline transition-colors duration-300 hover:text-accent"
-                >
-                  Work
-                </Link>
-              )}
-              {current !== "about" && (
-                <Link
-                  href="/about"
-                  className="text-[15px] text-text-3 no-underline transition-colors duration-300 hover:text-accent"
-                >
-                  About
-                </Link>
-              )}
-              <Link
-                href="/contact"
-                className="text-[15px] text-text-3 no-underline transition-colors duration-300 hover:text-accent"
-              >
-                Contact
-              </Link>
-            </div>
+            <ResumePdfLink className="text-[15px] text-text-3 no-underline transition-colors duration-300 hover:text-accent">
+              Résumé (PDF)
+            </ResumePdfLink>
           </div>
         </div>
 
         <div className="mt-10 flex flex-wrap items-center justify-between gap-4 font-mono text-[11px] uppercase tracking-[0.1em] text-muted-5">
-          <span>© 2026 Anna Makagonov</span>
-          <span>annthe.dev</span>
-          <span>Jersey City, NJ · 40.7178° N</span>
+          <span>© <CurrentYear /> Anna Makagonov</span>
         </div>
       </div>
     </footer>

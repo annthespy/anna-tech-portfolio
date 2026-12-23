@@ -38,7 +38,7 @@ function Bullet({ children }: { children: React.ReactNode }) {
 
 export default function WorkPage() {
   return (
-    <div className="min-h-screen overflow-x-hidden bg-bg">
+    <div className="min-h-screen overflow-x-clip bg-bg">
       <RevealOnScroll />
       <SiteHeader active="work" />
 
@@ -58,13 +58,8 @@ export default function WorkPage() {
           height={520}
         />
         <div className="relative z-[1]">
-          <div className="anim-fadeUp-1 flex flex-wrap items-center gap-[14px] font-mono text-[13px] uppercase tracking-[0.2em] text-muted-2">
-            <span className="text-accent">Selected Work</span>
-            <span className="inline-block h-px w-6 bg-edge-4" />
-            2021 — 2026
-          </div>
           <h1
-            className="anim-fadeUp-16 mt-[clamp(18px,2.5vw,32px)] font-semibold text-text"
+            className="anim-fadeUp-16 font-semibold text-text"
             style={{
               fontSize: "clamp(48px,9vw,128px)",
               lineHeight: "0.98",
@@ -440,7 +435,7 @@ export default function WorkPage() {
         </div>
       </section>
 
-      <SiteFooter current="work" />
+      <SiteFooter />
     </div>
   );
 }
