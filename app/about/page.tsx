@@ -111,7 +111,7 @@ export default function AboutPage() {
             }}
           >
             Engineer by trade, <span className="text-grad">builder</span> by
-            instinct.
+            instinct
           </h1>
         </div>
       </section>
@@ -133,20 +133,6 @@ export default function AboutPage() {
               aspect="4/5"
               className="max-w-[420px]"
             />
-            <div className="mt-5 flex flex-col gap-[7px] font-mono text-[12px] tracking-[0.04em] text-muted-3">
-              <div className="flex justify-between gap-3">
-                <span className="text-muted-5">ROLE</span>
-                <span>Lead Software Engineer</span>
-              </div>
-              <div className="flex justify-between gap-3">
-                <span className="text-muted-5">AT</span>
-                <span>MSG Entertainment</span>
-              </div>
-              <div className="flex justify-between gap-3">
-                <span className="text-muted-5">STATUS</span>
-                <span className="text-green">Open to lead roles</span>
-              </div>
-            </div>
           </div>
           <div>
             <p

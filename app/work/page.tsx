@@ -68,16 +68,15 @@ export default function WorkPage() {
           >
             Things I&apos;ve
             <br />
-            shipped.
+            shipped
           </h1>
           <p
             className="anim-fadeUp-30 mt-[clamp(26px,3vw,40px)] max-w-[54ch] text-muted"
             style={{ fontSize: "clamp(16px,1.6vw,20px)", lineHeight: "1.6" }}
           >
-            Six builds that span the founding of a venue&apos;s digital
-            presence, a $1M-revenue product, a payments integration trusted at
-            scale, and a couple of AI tools I made because I couldn&apos;t
-            help myself.
+            Six builds, including thesphere.com from 0 to 1, a suite booking
+            platform generating $1M+ a year, a certified payment integration,
+            and two AI tools I built on the side.
           </p>
         </div>
       </section>
@@ -96,7 +95,7 @@ export default function WorkPage() {
           </h2>
         </div>
 
-        {/* Sphere */}
+        {/* MSG.com */}
         <article
           data-reveal
           className="mt-[34px] grid items-start gap-[clamp(32px,5vw,64px)] border-t border-line-2 py-[clamp(44px,6vw,84px)]"
@@ -106,68 +105,7 @@ export default function WorkPage() {
             <div className="flex items-center gap-4 font-mono text-[12px] uppercase tracking-[0.1em] text-muted-4">
               <span className="text-[15px] text-accent">01</span>
               <span className="h-px w-[30px] bg-edge-4" />
-              <span className="text-muted-3">Founding Engineer · 2021–23</span>
-            </div>
-            <h3
-              className="m-0 mt-[14px] font-semibold text-text"
-              style={{
-                fontSize: "clamp(42px,6.5vw,82px)",
-                lineHeight: "0.98",
-                letterSpacing: "-0.04em",
-              }}
-            >
-              Sphere
-            </h3>
-            <p className="mt-5 max-w-[50ch] text-[16px] leading-[1.64] text-muted">
-              As a founding engineer on{" "}
-              <strong className="font-semibold text-text">thesphere.com</strong>
-              , I helped build the digital front door for the most advanced
-              immersive venue on the planet — from the first commit through a
-              high-stakes public launch.
-            </p>
-            <div className="mt-6 flex flex-col gap-[11px]">
-              <Bullet>
-                Architected core front-end systems from zero under intense
-                launch deadlines
-              </Bullet>
-              <Bullet>
-                Built for massive, spiky traffic around marquee event on-sales
-              </Bullet>
-              <Bullet>
-                Partnered closely with design to ship a brand-defining
-                experience
-              </Bullet>
-            </div>
-            <div className="mt-[26px] flex flex-wrap gap-2">
-              <span className={tag}>Next.js</span>
-              <span className={tag}>TypeScript</span>
-              <span className={tag}>React</span>
-              <span className={tag}>AWS</span>
-            </div>
-            <a
-              href="https://www.thesphere.com"
-              target="_blank"
-              rel="noopener"
-              className="mt-[28px] inline-flex items-center gap-[10px] border-b border-text pb-[5px] font-mono text-[12px] uppercase tracking-[0.1em] text-text no-underline transition-colors duration-300 hover:border-accent hover:text-accent"
-            >
-              Visit thesphere.com ↗
-            </a>
-          </div>
-          <ImageSlot placeholder="Sphere screenshot" />
-        </article>
-
-        {/* MSG.com */}
-        <article
-          data-reveal
-          className="grid items-start gap-[clamp(32px,5vw,64px)] border-t border-line-2 py-[clamp(44px,6vw,84px)]"
-          style={{ gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))" }}
-        >
-          <ImageSlot placeholder="MSG.com screenshot" className="order-1" />
-          <div className="order-2">
-            <div className="flex items-center gap-4 font-mono text-[12px] uppercase tracking-[0.1em] text-muted-4">
-              <span className="text-[15px] text-accent">02</span>
-              <span className="h-px w-[30px] bg-edge-4" />
-              <span className="text-muted-3">Tech Lead · 2023–Now</span>
+              <span className="text-muted-3">Tech Lead</span>
             </div>
             <h3
               className="m-0 mt-[14px] font-semibold text-text"
@@ -180,11 +118,10 @@ export default function WorkPage() {
               MSG.com
             </h3>
             <p className="mt-5 max-w-[50ch] text-[16px] leading-[1.64] text-muted">
-              I&apos;m the tech lead on{" "}
-              <strong className="font-semibold text-text">msg.com</strong> —
-              the flagship platform serving millions of fans across the Garden,
-              Radio City, Beacon, the Chicago Theatre and more. I own the
-              architecture and roadmap, and grow the team that ships it.
+              I lead technical design and development for{" "}
+              <strong className="font-semibold text-text">msg.com</strong>, the
+              flagship platform for the Garden, Radio City, the Beacon, the
+              Chicago Theatre and more.
             </p>
             <div className="mt-6 flex flex-col gap-[11px]">
               <Bullet>
@@ -201,8 +138,9 @@ export default function WorkPage() {
             <div className="mt-[26px] flex flex-wrap gap-2">
               <span className={tag}>React</span>
               <span className={tag}>Next.js</span>
+              <span className={tag}>TypeScript</span>
               <span className={tag}>Node.js</span>
-              <span className={tag}>Tech Lead</span>
+              <span className={tag}>AWS</span>
             </div>
             <a
               href="https://www.msg.com"
@@ -211,6 +149,77 @@ export default function WorkPage() {
               className="mt-[28px] inline-flex items-center gap-[10px] border-b border-text pb-[5px] font-mono text-[12px] uppercase tracking-[0.1em] text-text no-underline transition-colors duration-300 hover:border-accent hover:text-accent"
             >
               Visit msg.com ↗
+            </a>
+          </div>
+          <ImageSlot
+            src="/work-msg.png"
+            alt="MSG.com homepage showing New York Rangers tickets and event categories"
+            aspect="751/643"
+          />
+        </article>
+
+        {/* Sphere */}
+        <article
+          data-reveal
+          className="grid items-start gap-[clamp(32px,5vw,64px)] border-t border-line-2 py-[clamp(44px,6vw,84px)]"
+          style={{ gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))" }}
+        >
+          <ImageSlot
+            src="/work-sphere-metallica.png"
+            alt="thesphere.com event page for Metallica at Sphere with ticket options and upcoming shows"
+            aspect="751/713"
+            className="order-1"
+          />
+          <div className="order-2">
+            <div className="flex items-center gap-4 font-mono text-[12px] uppercase tracking-[0.1em] text-muted-4">
+              <span className="text-[15px] text-accent">02</span>
+              <span className="h-px w-[30px] bg-edge-4" />
+              <span className="text-muted-3">Founding Engineer</span>
+            </div>
+            <h3
+              className="m-0 mt-[14px] font-semibold text-text"
+              style={{
+                fontSize: "clamp(42px,6.5vw,82px)",
+                lineHeight: "0.98",
+                letterSpacing: "-0.04em",
+              }}
+            >
+              Sphere
+            </h3>
+            <p className="mt-5 max-w-[50ch] text-[16px] leading-[1.64] text-muted">
+              I architected and launched{" "}
+              <strong className="font-semibold text-text">thesphere.com</strong>{" "}
+              from 0 to 1, building the digital front door for one of the
+              world&apos;s most advanced immersive venues.
+            </p>
+            <div className="mt-6 flex flex-col gap-[11px]">
+              <Bullet>
+                Led CMS selection and designed the content architecture in
+                Hygraph
+              </Bullet>
+              <Bullet>
+                Partnered closely with design to ship a brand-defining
+                experience
+              </Bullet>
+              <Bullet>
+                Stayed up with zero downtime through the Super Bowl traffic
+                surge
+              </Bullet>
+            </div>
+            <div className="mt-[26px] flex flex-wrap gap-2">
+              <span className={tag}>Next.js</span>
+              <span className={tag}>React</span>
+              <span className={tag}>TypeScript</span>
+              <span className={tag}>AWS</span>
+              <span className={tag}>Hygraph</span>
+            </div>
+            <a
+              href="https://www.thesphere.com"
+              target="_blank"
+              rel="noopener"
+              className="mt-[28px] inline-flex items-center gap-[10px] border-b border-text pb-[5px] font-mono text-[12px] uppercase tracking-[0.1em] text-text no-underline transition-colors duration-300 hover:border-accent hover:text-accent"
+            >
+              Visit thesphere.com ↗
             </a>
           </div>
         </article>
@@ -238,30 +247,38 @@ export default function WorkPage() {
               Single Event Suites
             </h3>
             <p className="mt-5 max-w-[50ch] text-[16px] leading-[1.64] text-muted">
-              I led the build of a premium suite-booking product that let fans
-              reserve luxury suites for individual events — an experience that
-              generated{" "}
+              I led the build of a suite booking platform that lets fans
+              reserve luxury suites for individual events, generating{" "}
               <strong className="border-b border-accent font-semibold text-text">
-                over $1M in revenue
+                over $1M in annual revenue
               </strong>
               .
             </p>
             <div className="mt-6 flex flex-col gap-[11px]">
               <Bullet>
-                Owned the end-to-end booking flow, from discovery to checkout
+                Owned the booking flow end to end, from discovery to checkout
               </Bullet>
               <Bullet>
-                Turned a premium offering into a measurable, seven-figure
-                revenue line
+                Designed a conversion-focused experience with a seamless
+                booking flow
+              </Bullet>
+              <Bullet>
+                Reached that revenue with half the available inventory, at a
+                higher price per suite
               </Bullet>
             </div>
             <div className="mt-[26px] flex flex-wrap gap-2">
               <span className={tag}>React</span>
-              <span className={tag}>Node.js</span>
-              <span className={tag}>Revenue</span>
+              <span className={tag}>Next.js</span>
+              <span className={tag}>TypeScript</span>
+              <span className={tag}>AWS</span>
             </div>
           </div>
-          <ImageSlot placeholder="Suites screenshot" />
+          <ImageSlot
+            src="/work-suites.png"
+            alt="Single Event Suites reservation details for a suite at a New York Rangers game, with pass and deposit pricing"
+            aspect="751/676"
+          />
         </article>
 
         {/* FreedomPay */}
@@ -270,7 +287,12 @@ export default function WorkPage() {
           className="grid items-start gap-[clamp(32px,5vw,64px)] border-y border-line-2 py-[clamp(44px,6vw,84px)]"
           style={{ gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))" }}
         >
-          <ImageSlot placeholder="Checkout / payments" className="order-1" />
+          <ImageSlot
+            src="/work-payments.png"
+            alt="Suite reservation payment step with secure credit card fields powered by FreedomPay"
+            aspect="1024/574"
+            className="order-1"
+          />
           <div className="order-2">
             <div className="flex items-center gap-4 font-mono text-[12px] uppercase tracking-[0.1em] text-muted-4">
               <span className="text-[15px] text-accent">04</span>
@@ -288,25 +310,24 @@ export default function WorkPage() {
               FreedomPay
             </h3>
             <p className="mt-5 max-w-[50ch] text-[16px] leading-[1.64] text-muted">
-              Integrated{" "}
+              I designed and built a secure serverless payment service that
+              integrates{" "}
               <strong className="font-semibold text-text">FreedomPay</strong>{" "}
-              across MSG&apos;s purchase flows — making checkout fast, secure,
-              and PCI-conscious for high-volume ticketing and hospitality
-              transactions.
+              into MSG&apos;s booking experience, and took it through
+              production certification.
             </p>
             <div className="mt-6 flex flex-col gap-[11px]">
+              <Bullet>Built the service with Node.js and AWS Lambda</Bullet>
               <Bullet>
-                Connected secure payment processing to live booking experiences
+                Handled payment authorization, retries and failure recovery
               </Bullet>
-              <Bullet>
-                Hardened reliability for transactions that can&apos;t afford to
-                fail
-              </Bullet>
+              <Bullet>Completed FreedomPay production certification</Bullet>
             </div>
             <div className="mt-[26px] flex flex-wrap gap-2">
               <span className={tag}>Node.js</span>
+              <span className={tag}>AWS Lambda</span>
+              <span className={tag}>Serverless</span>
               <span className={tag}>Payments</span>
-              <span className={tag}>Security</span>
             </div>
           </div>
         </article>
@@ -337,6 +358,58 @@ export default function WorkPage() {
             <div className="flex items-center gap-4 font-mono text-[12px] uppercase tracking-[0.1em] text-muted-4">
               <span className="text-[15px] text-accent">05</span>
               <span className="h-px w-[30px] bg-edge-4" />
+              <span className="text-muted-3">Deep Atlas · RAG</span>
+            </div>
+            <h3
+              className="m-0 mt-[16px] font-semibold text-text"
+              style={{
+                fontSize: "clamp(32px,3.6vw,46px)",
+                lineHeight: "1.04",
+                letterSpacing: "-0.03em",
+              }}
+            >
+              Newsletter RAG
+            </h3>
+            <p className="mt-[16px] text-[15px] leading-[1.6] text-muted">
+              Ask questions about your email newsletters in plain language and
+              get answers with citations back to the source. Built during my
+              AI/ML training at{" "}
+              <strong className="font-semibold text-text">Deep Atlas</strong>.
+            </p>
+            <div className="mt-5 flex flex-col gap-[11px]">
+              <Bullet>
+                Combined vector and keyword search (BM25), fused and reranked
+                for relevance
+              </Bullet>
+              <Bullet>
+                Generated answers with Claude, constrained to the retrieved text
+                and cited by document and page
+              </Bullet>
+              <Bullet>
+                Built the pipeline from email files to a web app anyone can use
+              </Bullet>
+            </div>
+            <div className="mt-[22px] flex flex-wrap gap-2">
+              <span className={tag}>Python</span>
+              <span className={tag}>RAG</span>
+              <span className={tag}>ChromaDB</span>
+              <span className={tag}>Claude</span>
+              <span className={tag}>Streamlit</span>
+            </div>
+            <a
+              href="https://github.com/annthespy/newsletter-rag"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-flex items-center gap-[10px] border-b border-text pb-[5px] font-mono text-[12px] uppercase tracking-[0.1em] text-text no-underline transition-colors duration-300 hover:border-accent hover:text-accent"
+            >
+              View on GitHub ↗
+            </a>
+          </article>
+
+          <article data-reveal className="bg-bg-3 p-[clamp(30px,3.5vw,48px)]">
+            <div className="flex items-center gap-4 font-mono text-[12px] uppercase tracking-[0.1em] text-muted-4">
+              <span className="text-[15px] text-accent">06</span>
+              <span className="h-px w-[30px] bg-edge-4" />
               <span className="text-muted-3">Personal · Agents</span>
             </div>
             <h3
@@ -360,51 +433,6 @@ export default function WorkPage() {
               <span className={tag}>MCP</span>
               <span className={tag}>Node.js</span>
             </div>
-            <a
-              href="https://github.com/annthespy"
-              target="_blank"
-              rel="noopener"
-              className="mt-6 inline-flex items-center gap-[10px] border-b border-text pb-[5px] font-mono text-[12px] uppercase tracking-[0.1em] text-text no-underline transition-colors duration-300 hover:border-accent hover:text-accent"
-            >
-              View on GitHub ↗
-            </a>
-          </article>
-
-          <article data-reveal className="bg-bg-3 p-[clamp(30px,3.5vw,48px)]">
-            <div className="flex items-center gap-4 font-mono text-[12px] uppercase tracking-[0.1em] text-muted-4">
-              <span className="text-[15px] text-accent">06</span>
-              <span className="h-px w-[30px] bg-edge-4" />
-              <span className="text-muted-3">Personal · Claude API</span>
-            </div>
-            <h3
-              className="m-0 mt-[16px] font-semibold text-text"
-              style={{
-                fontSize: "clamp(32px,3.6vw,46px)",
-                lineHeight: "1.04",
-                letterSpacing: "-0.03em",
-              }}
-            >
-              PetVault
-            </h3>
-            <p className="mt-[16px] text-[15px] leading-[1.6] text-muted">
-              A home for everything about your pet, with the{" "}
-              <strong className="font-semibold text-text">Claude API</strong>{" "}
-              doing the heavy lifting — turning scattered records and notes
-              into clear, helpful answers for owners.
-            </p>
-            <div className="mt-[22px] flex flex-wrap gap-2">
-              <span className={tag}>Claude API</span>
-              <span className={tag}>React</span>
-              <span className={tag}>Next.js</span>
-            </div>
-            <a
-              href="https://github.com/annthespy"
-              target="_blank"
-              rel="noopener"
-              className="mt-6 inline-flex items-center gap-[10px] border-b border-text pb-[5px] font-mono text-[12px] uppercase tracking-[0.1em] text-text no-underline transition-colors duration-300 hover:border-accent hover:text-accent"
-            >
-              View on GitHub ↗
-            </a>
           </article>
         </div>
       </section>
