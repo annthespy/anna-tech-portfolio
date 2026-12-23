@@ -42,6 +42,10 @@ app/
   work/page.tsx     Selected Work + AI side projects
   about/page.tsx    Bio, timeline
   contact/page.tsx  Contact form (mailto) + direct links
+  og/route.tsx      1200×630 share image served at /og
+  icon.svg          Favicon (pink dot from the logo)
+  sitemap.ts        /sitemap.xml
+  robots.ts         /robots.txt
 public/
   Anna-Makagonov-Resume.pdf   One-page, text-based résumé
 components/
