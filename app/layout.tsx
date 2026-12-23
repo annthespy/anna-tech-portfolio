@@ -3,7 +3,7 @@ import "./globals.css";
 
 const title = "Anna Makagonov — Lead Software Engineer";
 const description =
-  "Lead software engineer & tech lead at MSG Entertainment. Founding engineer on Sphere, tech lead on MSG.com, and builder of AI-native tooling.";
+  "Lead Software Engineer at MSG Entertainment. Built thesphere.com from 0 to 1 and leads technical design for msg.com.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://annthe.dev"),
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
       default: title,
       template: "%s — Anna Makagonov",
     },
-    description: "Building the software behind unforgettable live experiences.",
+    description,
     url: "/",
     siteName: "Anna Makagonov",
     locale: "en_US",

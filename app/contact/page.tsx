@@ -9,7 +9,7 @@ import EmailLink, { EmailText } from "@/components/EmailLink";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with Anna Makagonov about ambitious projects or shipping software at scale.",
+    "Get in touch about ambitious projects or shipping software at scale.",
   alternates: { canonical: "/contact" },
   openGraph: {
     url: "/contact",

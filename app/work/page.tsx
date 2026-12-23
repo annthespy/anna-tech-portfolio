@@ -9,7 +9,7 @@ import RadialGlow from "@/components/RadialGlow";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Selected work by Anna Makagonov: founding engineer on Sphere, tech lead on MSG.com, a $1M suites product, payments at scale, and AI tools.",
+    "Selected work: thesphere.com, msg.com, a $1M+ suite booking platform, FreedomPay payments and AI tools.",
   alternates: { canonical: "/work" },
   openGraph: {
     url: "/work",
