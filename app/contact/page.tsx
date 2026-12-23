@@ -1,16 +1,15 @@
 import type { Metadata } from "next";
 import SiteHeader from "@/components/SiteHeader";
-import CompactFooter from "@/components/CompactFooter";
+import SiteFooter from "@/components/SiteFooter";
 import RevealOnScroll from "@/components/RevealOnScroll";
 import RadialGlow from "@/components/RadialGlow";
 import ContactForm from "@/components/ContactForm";
 import EmailLink, { EmailText } from "@/components/EmailLink";
-import ResumePdfLink from "@/components/ResumePdfLink";
 
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Anna Makagonov about a lead or tech-lead role, or about shipping software at scale.",
+    "Get in touch with Anna Makagonov about ambitious projects or shipping software at scale.",
   alternates: { canonical: "/contact" },
   openGraph: {
     url: "/contact",
@@ -47,42 +46,30 @@ export default function ContactPage() {
           height={520}
         />
         <div className="relative z-[1]">
-          <div className="anim-fadeUp-1 flex flex-wrap items-center gap-[14px] font-mono text-[13px] uppercase tracking-[0.2em] text-muted-2">
-            <span className="inline-flex items-center gap-2 text-muted-3">
-              <span
-                className="inline-block h-[7px] w-[7px] animate-blink-fast rounded-full bg-green"
-                style={{ boxShadow: "0 0 10px #3ee08f" }}
-              />
-              Open to lead roles
-            </span>
-            <span className="inline-block h-px w-6 bg-edge-4" />
-            Replies within a day or two
-          </div>
           <h1
-            className="anim-fadeUp-16 mt-[clamp(18px,2.5vw,32px)] font-semibold text-text"
+            className="anim-fadeUp-16 font-semibold text-text"
             style={{
               fontSize: "clamp(48px,9vw,128px)",
               lineHeight: "0.98",
               letterSpacing: "-0.04em",
             }}
           >
-            Let&apos;s <span className="text-grad">talk.</span>
+            Let&apos;s <span className="text-grad">talk</span>
           </h1>
           <p
             className="anim-fadeUp-30 mt-[clamp(24px,3vw,38px)] max-w-[50ch] text-muted"
             style={{ fontSize: "clamp(16px,1.6vw,20px)", lineHeight: "1.6" }}
           >
-            Hiring for a lead or tech-lead role, building something ambitious,
-            or just want to compare notes on shipping at scale? Drop me a line.
+            Building something ambitious, or want to compare notes on shipping
+            at scale? Drop me a line.
           </p>
-          <ResumePdfLink className="anim-fadeUp-30 mt-[clamp(28px,3vw,40px)] inline-flex items-center rounded-full bg-text px-[22px] py-[15px] font-mono text-[12px] tracking-[0.08em] text-bg no-underline transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_6px_18px_-6px_rgba(255,255,255,0.4)]" />
         </div>
       </section>
 
       {/* TWO COLUMNS */}
       <section
         className="mx-auto w-full max-w-[1280px] flex-1 px-10"
-        style={{ paddingBottom: "clamp(72px,9vw,120px)" }}
+        style={{ paddingBottom: "clamp(24px,3vw,40px)" }}
       >
         <div
           className="grid items-start gap-[clamp(40px,6vw,90px)] border-t border-line-2 pt-[clamp(40px,5vw,64px)]"
@@ -153,35 +140,11 @@ export default function ContactPage() {
                 </span>
               </a>
             </div>
-            <div className="mt-9 grid gap-5">
-              <div className="rounded-[12px] border border-edge-2 bg-bg-3 p-[22px]">
-                <div className="mb-3 font-mono text-[11px] uppercase tracking-[0.12em] text-muted-4">
-                  Status
-                </div>
-                <div
-                  className="inline-flex items-center gap-[9px] font-semibold text-text"
-                  style={{
-                    fontSize: "23px",
-                    lineHeight: "1.1",
-                    letterSpacing: "-0.02em",
-                  }}
-                >
-                  <span
-                    className="inline-block h-[10px] w-[10px] shrink-0 animate-blink-fast rounded-full bg-green"
-                    style={{ boxShadow: "0 0 10px #3ee08f" }}
-                  />
-                  Available
-                </div>
-                <div className="mt-[10px] font-mono text-[11px] text-muted-3">
-                  Lead / Tech-lead roles
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </section>
 
-      <CompactFooter omit="contact" />
+      <SiteFooter showCta={false} />
     </div>
   );
 }

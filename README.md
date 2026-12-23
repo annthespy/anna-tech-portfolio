@@ -46,8 +46,7 @@ public/
   Anna-Makagonov-Resume.pdf   One-page, text-based résumé
 components/
   SiteHeader.tsx    Sticky top nav (per-page active state)
-  SiteFooter.tsx    Big “Let’s talk” footer (Home, Work, About)
-  CompactFooter.tsx Slim footer (Contact)
+  SiteFooter.tsx    Shared footer; “Let’s talk” CTA on Home and About
   RadialGlow.tsx      The pink-to-purple glow blob behind every hero
   RevealOnScroll.tsx  IntersectionObserver-powered fade-ins
   AnimatedCount.tsx   Easing counter for the “By the numbers” stats
@@ -76,7 +75,6 @@ Configured in `tailwind.config.ts` under `theme.extend`:
 | `edge-3`         | `#2e2e34` (button outlines)      |
 | `accent`         | `#ff3b6b` (hot pink)             |
 | `accent-2`       | `#b15bff` (purple, gradient end) |
-| `green`          | `#3ee08f` (“available” dot)      |
 
 The `.text-grad` utility renders the pink→purple gradient on accent words.
 

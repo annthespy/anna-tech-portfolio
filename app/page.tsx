@@ -361,7 +361,7 @@ export default function HomePage() {
       {/* ABOUT TEASER */}
       <section
         className="mx-auto max-w-[1280px] px-10"
-        style={{ paddingBottom: "clamp(72px,9vw,120px)" }}
+        style={{ paddingBottom: "clamp(24px,3vw,40px)" }}
       >
         <div
           data-reveal

@@ -442,7 +442,7 @@ export default function WorkPage() {
         className="mx-auto max-w-[1280px] px-10"
         style={{
           paddingTop: "clamp(64px,8vw,110px)",
-          paddingBottom: "clamp(72px,9vw,120px)",
+          paddingBottom: "clamp(24px,3vw,40px)",
         }}
       >
         <div data-reveal className="text-center">
@@ -453,9 +453,9 @@ export default function WorkPage() {
             href="/about"
             className="mt-[18px] inline-block font-semibold text-text no-underline transition-colors duration-300 hover:text-accent"
             style={{
-              fontSize: "clamp(34px,5.5vw,70px)",
-              lineHeight: "1.05",
-              letterSpacing: "-0.035em",
+              fontSize: "clamp(28px,4.4vw,56px)",
+              lineHeight: "1.08",
+              letterSpacing: "-0.03em",
             }}
           >
             Read about how I got here <span>→</span>
@@ -463,7 +463,7 @@ export default function WorkPage() {
         </div>
       </section>
 
-      <SiteFooter />
+      <SiteFooter showCta={false} />
     </div>
   );
 }

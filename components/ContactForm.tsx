@@ -69,7 +69,7 @@ export default function ContactForm() {
         <input
           type="text"
           required
-          placeholder="Jane Recruiter"
+          placeholder="Jane Smith"
           value={name}
           onChange={(e) => setName(e.target.value)}
           className={inputBase}
@@ -91,7 +91,7 @@ export default function ContactForm() {
         <textarea
           required
           rows={4}
-          placeholder="Tell me a little about the role or project…"
+          placeholder="Tell me a little about what you’re working on…"
           value={msg}
           onChange={(e) => setMsg(e.target.value)}
           className={inputBase + " resize-y leading-[1.5]"}

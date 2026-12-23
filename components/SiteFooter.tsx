@@ -4,29 +4,37 @@ import ResumePdfLink from "./ResumePdfLink";
 import CurrentYear from "./CurrentYear";
 
 /**
- * Big "Let's talk" footer used on Home, Work, About.
+ * Footer used on every page. The "Let's talk" CTA shows on Home and About.
  */
-export default function SiteFooter() {
+export default function SiteFooter({ showCta = true }: { showCta?: boolean }) {
   return (
     <footer className="border-t border-line bg-bg-2 text-text">
-      <div className="mx-auto max-w-[1280px] px-10 pb-[clamp(32px,4vw,44px)] pt-[clamp(64px,8vw,104px)]">
-        <div className="font-mono text-[12px] uppercase tracking-[0.2em] text-muted-3">
-          Let&apos;s talk
-        </div>
-        <Link
-          href="/contact"
-          className="mt-[18px] block max-w-[22ch] font-semibold text-text no-underline transition-colors duration-300 hover:text-accent"
-          style={{
-            fontSize: "clamp(28px,4.4vw,56px)",
-            lineHeight: "1.08",
-            letterSpacing: "-0.03em",
-          }}
-        >
-          Let&apos;s build something unforgettable <span>→</span>
-        </Link>
+      <div className="mx-auto max-w-[1280px] px-10 pb-[clamp(32px,4vw,44px)] pt-[clamp(40px,5vw,64px)]">
+        {showCta && (
+          <>
+            <div className="font-mono text-[12px] uppercase tracking-[0.2em] text-muted-3">
+              Let&apos;s talk
+            </div>
+            <Link
+              href="/contact"
+              className="mt-[18px] block max-w-[22ch] font-semibold text-text no-underline transition-colors duration-300 hover:text-accent"
+              style={{
+                fontSize: "clamp(28px,4.4vw,56px)",
+                lineHeight: "1.08",
+                letterSpacing: "-0.03em",
+              }}
+            >
+              Let&apos;s build something unforgettable <span>→</span>
+            </Link>
+          </>
+        )}
 
         <div
-          className="mt-[clamp(48px,6vw,80px)] grid gap-8 border-t border-line-3 pt-9"
+          className={
+            showCta
+              ? "mt-[clamp(48px,6vw,80px)] grid gap-8 border-t border-line-3 pt-9"
+              : "grid gap-8"
+          }
           style={{ gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))" }}
         >
           <div>

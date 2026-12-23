@@ -33,7 +33,6 @@ const config: Config = {
         // Accents
         accent: "#ff3b6b",
         "accent-2": "#b15bff",
-        green: "#3ee08f",
       },
       fontFamily: {
         sans: ["Outfit", "ui-sans-serif", "system-ui", "sans-serif"],
@@ -60,7 +59,6 @@ const config: Config = {
       animation: {
         marquee: "marquee 38s linear infinite",
         blink: "blink 2.6s ease-in-out infinite",
-        "blink-fast": "blink 2s ease-in-out infinite",
         pop: "pop .5s cubic-bezier(.2,.7,.2,1) both",
         glowpulse: "glowpulse 6s ease-in-out infinite",
       },

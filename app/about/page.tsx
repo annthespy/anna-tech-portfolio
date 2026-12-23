@@ -1,11 +1,9 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import RevealOnScroll from "@/components/RevealOnScroll";
 import ImageSlot from "@/components/ImageSlot";
 import RadialGlow from "@/components/RadialGlow";
-import ResumePdfLink from "@/components/ResumePdfLink";
 
 export const metadata: Metadata = {
   title: "About",
@@ -143,41 +141,30 @@ export default function AboutPage() {
                 letterSpacing: "-0.02em",
               }}
             >
-              I build software that millions of fans actually touch — the
+              I build software that millions of fans actually touch: the
               ticket they buy, the suite they book, the page that introduces
               them to a venue they&apos;ll never forget.
             </p>
             <div className="mt-[30px] flex max-w-[58ch] flex-col gap-[18px] text-[16.5px] leading-[1.72] text-muted">
               <p className="m-0">
-                My route into engineering wasn&apos;t the traditional one. I
-                went through the{" "}
-                <strong className="font-semibold text-text">Hack Reactor</strong>{" "}
-                immersive bootcamp in NYC, traded a previous career for a
-                keyboard, and never looked back. What I lacked in a CS degree I
-                made up for in obsession — shipping, breaking, fixing, and
-                shipping again.
-              </p>
-              <p className="m-0">
-                That obsession landed me at{" "}
+                At{" "}
                 <strong className="font-semibold text-text">
                   MSG Entertainment
                 </strong>
-                , where I became a founding engineer on{" "}
+                , I architected and launched{" "}
                 <strong className="font-semibold text-text">thesphere.com</strong>{" "}
-                and, later, the tech lead on{" "}
-                <strong className="font-semibold text-text">msg.com</strong>.
-                Along the way I led a product to{" "}
-                <strong className="font-semibold text-text">
-                  $1M in revenue
-                </strong>{" "}
-                and integrated the payments that keep it all running.
+                from 0 to 1, built a suite booking platform generating{" "}
+                <strong className="font-semibold text-text">$1M+ a year</strong>
+                , and integrated the payments behind it.
               </p>
               <p className="m-0">
-                These days I lead teams and architecture, but I still love
-                being close to the code — increasingly with AI in the loop. On
-                nights and weekends I build agentic tools with LangChain, MCP,
-                and the Claude API, because the best way to understand where
-                software is going is to build there yourself.
+                Today I lead technical design for{" "}
+                <strong className="font-semibold text-text">msg.com</strong>,
+                guiding architecture, reviewing code and mentoring engineers. I
+                still love being close to the code, increasingly with AI in the
+                loop. Outside work I build AI tools, from retrieval-augmented
+                search to agents, because the best way to understand where
+                software is going is to build it yourself.
               </p>
             </div>
           </div>
@@ -187,7 +174,7 @@ export default function AboutPage() {
       {/* TIMELINE */}
       <section
         className="mx-auto max-w-[1280px] px-10"
-        style={{ paddingTop: "clamp(48px,6vw,84px)", paddingBottom: "clamp(48px,6vw,84px)" }}
+        style={{ paddingTop: "clamp(48px,6vw,84px)", paddingBottom: "clamp(24px,3vw,40px)" }}
       >
         <div
           data-reveal
@@ -203,78 +190,38 @@ export default function AboutPage() {
           >
             The path so far
           </h2>
-          <span className="font-mono text-[12px] uppercase tracking-[0.14em] text-muted-4">
-            Bootcamp → Lead
-          </span>
         </div>
         <div className="flex flex-col">
           <TimelineItem
-            marker="The pivot"
+            marker="2025 – Now"
             markerColor="accent"
-            title="Hack Reactor, NYC"
-            desc="An immersive, full-time software engineering bootcamp. Months of relentless building that turned a career change into a craft."
+            title="Lead Software Engineer, MSG.com"
+            desc="Leading technical design for the flagship platform across MSG's venues."
           />
           <TimelineItem
-            marker="2021 — 23"
+            marker="2023 – 2025"
             markerColor="white"
-            title="Founding Engineer — Sphere"
-            desc="Joined MSG Entertainment and helped build thesphere.com from zero to launch — the digital presence for the world's most advanced immersive venue."
+            title="Senior Software Engineer, Sphere and Suites"
+            desc="Launched thesphere.com and the suite booking platform, and took FreedomPay through production certification."
           />
           <TimelineItem
-            marker="2023 — Now"
+            marker="2021 – 2023"
             markerColor="white"
-            title="Tech Lead — MSG.com"
-            desc="Leading architecture, performance, and team for the flagship platform across MSG's iconic venues — plus the $1M Single Event Suites product and FreedomPay integration."
+            title="Software Engineer, MSG Entertainment"
+            desc="Built a shared sign-up component, improved site search and SEO, and moved analytics to GA4."
           />
-          <div
-            data-reveal
-            className="grid gap-[clamp(20px,4vw,56px)] border-y border-line-2 py-7"
-            style={{ gridTemplateColumns: "minmax(120px, 180px) 1fr" }}
-          >
-            <div className="flex items-start gap-3 font-mono text-[12px] uppercase tracking-[0.1em] text-muted-3">
-              <span
-                className="mt-1 h-2 w-2 shrink-0 rounded-full"
-                style={{ background: "#ffffff" }}
-              />
-              Always
-            </div>
-            <div>
-              <h3
-                className="m-0 font-semibold text-text"
-                style={{
-                  fontSize: "clamp(24px,3vw,32px)",
-                  lineHeight: "1.1",
-                  letterSpacing: "-0.02em",
-                }}
-              >
-                Building with AI, on the side
-              </h3>
-              <p className="mt-[10px] max-w-[60ch] text-[15.5px] leading-[1.6] text-muted">
-                Agentic tooling with LangChain &amp; MCP, products on the
-                Claude API — staying hands-on at the edge of where engineering
-                is heading.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section
-        className="mx-auto max-w-[1280px] px-10"
-        style={{ paddingTop: "clamp(56px,7vw,100px)", paddingBottom: "clamp(56px,7vw,100px)" }}
-      >
-        <div
-          data-reveal
-          className="flex flex-wrap items-center gap-4"
-        >
-          <ResumePdfLink className="inline-flex items-center rounded-full bg-accent px-[22px] py-[15px] font-mono text-[12px] tracking-[0.08em] text-text no-underline transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_12px_30px_-10px_rgba(255,59,107,0.6)]" />
-          <Link
-            href="/contact"
-            className="inline-flex items-center gap-[10px] rounded-full border border-edge-3 bg-transparent px-[22px] py-[15px] font-mono text-[12px] uppercase tracking-[0.08em] text-text no-underline transition-colors duration-300 hover:border-accent hover:text-accent"
-          >
-            Get in touch
-          </Link>
+          <TimelineItem
+            marker="2020 – 2021"
+            markerColor="white"
+            title="Software Engineering Resident, Galvanize"
+            desc="Built internal features and mentored 100+ students in JavaScript, React and Node.js."
+          />
+          <TimelineItem
+            marker="Always"
+            markerColor="white"
+            title="Building with AI"
+            desc="Retrieval-augmented generation, MCP and the Claude API."
+          />
         </div>
       </section>
 
