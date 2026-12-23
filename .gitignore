@@ -8,3 +8,4 @@ out
 npm-cache
 coverage
 *.tsbuildinfo
+next-env.d.ts
