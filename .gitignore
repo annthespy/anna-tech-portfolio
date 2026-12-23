@@ -7,3 +7,4 @@ out
 *.log
 npm-cache
 coverage
+*.tsbuildinfo

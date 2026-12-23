@@ -1,7 +1,7 @@
 # Anna Makagonov — Portfolio (Next.js)
 
-A four-page **dark-mode** editorial portfolio site built with **Next.js 14
-(App Router)**, **TypeScript**, and **Tailwind CSS**. It's a faithful port
+A four-page **dark-mode** editorial portfolio site built with **Next.js 16
+(App Router)**, **React 19**, **TypeScript**, and **Tailwind CSS**. It's a faithful port
 of the revised Claude-designed `.dc.html` reference into an idiomatic
 React/Next app.
 
@@ -30,7 +30,7 @@ Open <http://localhost:3000>.
 | `npm run dev`   | Start the dev server with hot reload      |
 | `npm run build` | Production build                          |
 | `npm start`     | Serve the production build                |
-| `npm run lint`  | Run `next lint`                           |
+| `npm run typecheck` | Type-check with `tsc --noEmit`        |
 
 ## Project structure
 
